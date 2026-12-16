@@ -13,6 +13,13 @@ void InsertionSort(int arr[],int n){
     }
 }
 int main(){
+    int arr[]={4,7,8,3,1,2,9,10,5,6};
+    int n=sizeof(arr)/sizeof(int);
+    InsertionSort(arr,n);
+
+    for(int i=0;i<n;i++){
+        cout<<"\t"<<arr[i];
+    }
 
     return 0;
 }

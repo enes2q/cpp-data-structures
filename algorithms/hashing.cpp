@@ -34,7 +34,7 @@ void print(){
     for(int i=0;i<size;i++)
         cout<<"\t"<<arr[i];
 }
-main(){
+int main(){
 init();
 insert(12); //key = 12 % 7 ==> 5
 insert(-3); //key = -3 % 7 ==> -3

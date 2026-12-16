@@ -11,7 +11,7 @@ Practice implementations from the lectures:
 | `insertion_sort.cpp`, `selection_sort.cpp` | Simple O(n²) sorting |
 | `quick_sort.cpp`, `merge_sort.cpp` | Divide and conquer sorting |
 | `heapify.cpp` | Max-heap and heapify |
-| `binary_tree_traversal.cpp`, `tree_prepost.cpp` | Binary tree inorder, preorder and postorder traversal |
+| `tree_prepost.cpp` | Binary tree inorder, preorder and postorder traversal |
 | `hashing.cpp` | Hash table with the division method |
 | `linked_list.cpp` | Singly linked list |
 
@@ -28,4 +28,12 @@ printf "PUSH A\nPUSH B\nADD\nPUSH C\nMUL\nEND\n" | ./expr
 Infix: ((A+B)*C)
 Postfix: AB+C*
 Prefix: *+ABC
+```
+
+## Tests
+
+`test.sh` compiles every program and checks its output:
+
+```bash
+bash test.sh
 ```
