@@ -29,3 +29,11 @@ Infix: ((A+B)*C)
 Postfix: AB+C*
 Prefix: *+ABC
 ```
+
+## Tests
+
+`test.sh` compiles every program and checks its output:
+
+```bash
+bash test.sh
+```

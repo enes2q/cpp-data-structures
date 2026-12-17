@@ -108,6 +108,10 @@ int main() {
             }
             return 0;
         }
+        else {
+            cout << "INVALID EXPRESSION" << endl;
+            return 0;
+        }
     }
 
     return 0;
